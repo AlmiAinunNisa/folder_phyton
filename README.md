@@ -1,0 +1,4 @@
+- nama kelompok :
+- almi ainun nisa (TI22250002)
+- nita safera (T122250032)
+- sofia ramanda (TI22250040)
